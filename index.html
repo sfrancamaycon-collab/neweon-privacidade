@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de privacidade — extensão NewEon | Inteligência de Fundos</title>
+  <style>
+    :root { --teal:#2a9389; --ink:#233f45; --txt:#1f2937; --muted:#5b6b70; --bg:#f7f9f9; }
+    * { box-sizing: border-box; }
+    body { margin:0; font:16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; color:var(--txt); background:var(--bg); }
+    header { background: linear-gradient(135deg, var(--teal), var(--ink)); color:#fff; padding:28px 20px; }
+    header .marca { letter-spacing:.12em; font-size:12px; text-transform:uppercase; color:#bfe0dc; }
+    header h1 { margin:8px 0 0; font-size:22px; font-weight:700; }
+    main { max-width:720px; margin:0 auto; padding:28px 20px 64px; }
+    h2 { color:var(--ink); font-size:18px; margin:28px 0 8px; }
+    p, li { color:var(--txt); }
+    ul { padding-left:1.2em; }
+    .meta { color:var(--muted); font-size:14px; margin-top:4px; }
+    footer { max-width:720px; margin:0 auto; padding:0 20px 40px; color:var(--muted); font-size:13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="marca">NewEon · Inteligência de Fundos</div>
+    <h1>Política de privacidade da extensão Chrome</h1>
+  </header>
+  <main>
+    <p class="meta">Versão 0.5.0 · vigente a partir de 1º de dezembro de 2026.</p>
+    <p>Esta política descreve como a extensão de navegador <strong>NewEon | Inteligência de Fundos</strong> (“a extensão”) trata dados. Ela vale para a publicação na Chrome Web Store e para o uso da extensão no Google Chrome.</p>
+
+    <h2>1. Quem é o responsável</h2>
+    <p>A extensão é um complemento da plataforma NewEon instalada no ambiente do cliente (em regra, o computador ou a rede local em que a plataforma já roda). A NewEon, na qualidade de desenvolvedora da extensão, <strong>não opera um servidor na nuvem para esta extensão</strong> e <strong>não recebe, não armazena e não vê</strong> os dados circulados por ela.</p>
+    <p>A extensão é publicada na Chrome Web Store por <strong>Full Capital Trust Ltda</strong> (Brasil), CNPJ 38.014.687/0001-97, em nome da NewEon. Contato: <a href="mailto:sfranca.maycon@gmail.com">sfranca.maycon@gmail.com</a>.</p>
+    <p>O tratamento dos dados que transitam pela plataforma NewEon do cliente segue as regras e o contrato já aplicáveis a essa plataforma, não esta política.</p>
+
+    <h2>2. O que a extensão faz</h2>
+    <p>A extensão atua somente nas páginas da Consulta Consolidada de Fundos da CVM (<code>cvmweb.cvm.gov.br</code> e <code>sistemas.cvm.gov.br</code>). Ela lê identificadores de fundos visíveis nessa consulta (como o CNPJ) para pedir à plataforma NewEon do próprio usuário o complemento de informações (total de fundos por administrador, patrimônio líquido, prestadores, pontualidade e documentos públicos) e exibi-los na mesma página.</p>
+
+    <h2>3. Quais dados são tratados</h2>
+    <ul>
+      <li><strong>Conteúdo da página da CVM:</strong> CNPJ e demais identificadores já visíveis na tabela de resultados, usados só para consultar a plataforma NewEon escolhida no popup.</li>
+      <li><strong>Informações de autenticação:</strong> o cookie de sessão da NewEon que já existe no navegador, depois que o usuário entra na plataforma, é enviado apenas ao endereço da plataforma que ele selecionou, para autenticar as chamadas da extensão. A extensão não pede, não guarda e não envia senhas.</li>
+      <li><strong>Identificação do usuário logado:</strong> o nome ou o e-mail devolvidos pela própria plataforma no teste de conexão, exibidos no popup como status (“Conectado”). Não são remetidos a ninguém além desse servidor.</li>
+      <li><strong>Preferências locais:</strong> o endereço da plataforma escolhido (“Este Mac” ou “Rede local”) e se as colunas estão ligadas. Ficam só no armazenamento local do Chrome, neste navegador.</li>
+    </ul>
+    <p>A extensão <strong>não</strong> coleta histórico de navegação, localização, dados de pagamento, dados de saúde nem comunicações pessoais. <strong>Não</strong> usa cookies próprios de rastreamento.</p>
+
+    <h2>4. Para onde os dados vão</h2>
+    <p>Os dados circulam apenas:</p>
+    <ul>
+      <li>no próprio navegador (exibição na página da CVM, no painel e no popup; preferências no <code>chrome.storage.local</code>); e</li>
+      <li>entre o navegador e o <strong>servidor NewEon do cliente</strong>, no endereço que o usuário configurou no popup — em geral <code>http://127.0.0.1:8765</code> (este computador) ou <code>http://192.168.1.78:8765</code> (rede local). A permissão da rede local só é pedida se essa opção for escolhida.</li>
+    </ul>
+    <p><strong>Nada é enviado a terceiros</strong>, a redes de anúncio, a ferramentas de analytics ou a um serviço de nuvem da NewEon por causa desta extensão. A extensão também não envia dados aos sites da CVM além do que o próprio navegador já faria ao visitar essas páginas.</p>
+    <p>O tráfego com a plataforma do cliente usa HTTP no endereço local ou na rede interna, porque é assim que essa plataforma é servida hoje no computador do usuário. Esse tráfego não sai para a internet pública nesta versão. O acesso a partir de outra rede (por exemplo, via Tailscale) não faz parte desta versão.</p>
+
+    <h2>5. Base e finalidade</h2>
+    <p>Os dados são tratados só para a finalidade única da extensão: enriquecer a Consulta Consolidada da CVM com as informações da plataforma NewEon do usuário. Não são usados para publicidade, perfilamento, pontuação de crédito nem transferência a terceiros.</p>
+
+    <h2>6. Conservação</h2>
+    <p>As preferências ficam no navegador até o usuário as alterar, limpar os dados do site da extensão ou desinstalar a extensão. A extensão não grava um histórico próprio de consultas. O que a plataforma NewEon do cliente conservar segue as regras dessa plataforma.</p>
+
+    <h2>7. Direitos e contato</h2>
+    <p>Para desligar as colunas, use o interruptor do popup. Para apagar as preferências locais, desinstale a extensão ou limpe os dados dela no Chrome. Pedidos relativos aos dados guardados na plataforma NewEon do cliente devem ser feitos pelos canais já usados com o administrador dessa plataforma.</p>
+    <p>Dúvidas sobre esta extensão: fale com o administrador NewEon da sua organização ou, se for o caso, pelo e-mail <a href="mailto:sfranca.maycon@gmail.com">sfranca.maycon@gmail.com</a> (Full Capital Trust Ltda, publicadora da extensão).</p>
+
+    <h2>8. Alterações</h2>
+    <p>Se esta política mudar de forma relevante, a data e o número da versão no topo desta página serão atualizados. A versão vigente é a publicada neste endereço.</p>
+  </main>
+  <footer>NewEon | Inteligência de Fundos · extensão Chrome 0.5.0</footer>
+</body>
+</html>
